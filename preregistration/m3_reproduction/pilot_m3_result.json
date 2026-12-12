@@ -1,0 +1,19 @@
+{
+ "n_videos": 48,
+ "decode_s_per_video": 0.07120916247367859,
+ "train_encode_s_per_video": 0.7082706292470297,
+ "tokens_per_video": 36864,
+ "encode_peak_GB": 5.519704064,
+ "eval_encode_s_per_video": 2.102942183613777,
+ "probe_B4_s_per_step": 0.20774965286254882,
+ "probe_B4_peak_GB": 7.093433344,
+ "probe_B16_s_per_step": 0.15190162658691406,
+ "probe_B16_peak_GB": 17.291088896,
+ "n_train": 5159,
+ "n_val": 732,
+ "n_test": 1551,
+ "est_train_h_per_epoch": 1.0149911600792851,
+ "est_eval_h_per_epoch": 1.3336158347750704,
+ "est_fold_h_20ep_eval_each": 46.97213989708711,
+ "est_fold_h_20ep_eval_last": 21.633439036360773
+}

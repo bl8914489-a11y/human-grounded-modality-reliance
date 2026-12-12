@@ -1,0 +1,190 @@
+12-10 09:18:13 start train {'phase': 'train', 'epochs': 20, 'bs': 4, 'budget_h': 9.6, 'seed': 0, 'limit': 0, 'k_views': 2}
+12-10 09:28:43 ep 1 step 200/1290 lossUV 3.437 lossF1 1.750 lr 1.00e-03 10.3 min
+12-10 09:38:57 ep 1 step 400/1290 lossUV 2.649 lossF1 1.531 lr 9.99e-04 20.5 min
+12-10 09:49:11 ep 1 step 600/1290 lossUV 2.345 lossF1 1.401 lr 9.99e-04 30.7 min
+12-10 09:59:25 ep 1 step 800/1290 lossUV 2.104 lossF1 1.308 lr 9.98e-04 41.0 min
+12-10 10:09:39 ep 1 step 1000/1290 lossUV 1.951 lossF1 1.243 lr 9.96e-04 51.2 min
+12-10 10:19:54 ep 1 step 1200/1290 lossUV 1.841 lossF1 1.199 lr 9.95e-04 61.5 min
+12-10 10:24:30 epoch 1/20 done in 1.10 h; lossUV 1.799 lossF1 1.182
+12-10 10:34:45 ep 2 step 200/1290 lossUV 1.335 lossF1 0.889 lr 9.92e-04 10.3 min
+12-10 10:45:01 ep 2 step 400/1290 lossUV 1.265 lossF1 0.884 lr 9.89e-04 20.5 min
+12-10 10:55:18 ep 2 step 600/1290 lossUV 1.262 lossF1 0.863 lr 9.87e-04 30.8 min
+12-10 11:05:33 ep 2 step 800/1290 lossUV 1.417 lossF1 0.853 lr 9.84e-04 41.1 min
+12-10 11:15:48 ep 2 step 1000/1290 lossUV 2.743 lossF1 0.853 lr 9.81e-04 51.3 min
+12-10 11:26:05 ep 2 step 1200/1290 lossUV 2.477 lossF1 0.833 lr 9.77e-04 61.6 min
+12-10 11:30:44 epoch 2/20 done in 1.10 h; lossUV 2.375 lossF1 0.831
+12-10 11:40:58 ep 3 step 200/1290 lossUV 0.912 lossF1 0.749 lr 9.72e-04 10.2 min
+12-10 11:51:14 ep 3 step 400/1290 lossUV 0.881 lossF1 0.745 lr 9.67e-04 20.5 min
+12-10 12:01:31 ep 3 step 600/1290 lossUV 0.901 lossF1 0.722 lr 9.63e-04 30.8 min
+12-10 12:11:46 ep 3 step 800/1290 lossUV 0.882 lossF1 0.729 lr 9.58e-04 41.0 min
+12-10 12:22:02 ep 3 step 1000/1290 lossUV 0.862 lossF1 0.728 lr 9.53e-04 51.3 min
+12-10 12:32:19 ep 3 step 1200/1290 lossUV 0.853 lossF1 0.723 lr 9.48e-04 61.6 min
+12-10 12:37:00 epoch 3/20 done in 1.10 h; lossUV 0.849 lossF1 0.716
+12-10 12:47:15 ep 4 step 200/1290 lossUV 0.807 lossF1 0.673 lr 9.40e-04 10.2 min
+12-10 12:57:30 ep 4 step 400/1290 lossUV 0.844 lossF1 0.644 lr 9.34e-04 20.5 min
+12-10 13:07:47 ep 4 step 600/1290 lossUV 0.945 lossF1 0.637 lr 9.28e-04 30.8 min
+12-10 13:18:03 ep 4 step 800/1290 lossUV 0.900 lossF1 0.653 lr 9.21e-04 41.1 min
+12-10 13:28:21 ep 4 step 1000/1290 lossUV 0.884 lossF1 0.654 lr 9.15e-04 51.4 min
+12-10 13:38:38 ep 4 step 1200/1290 lossUV 0.848 lossF1 0.651 lr 9.08e-04 61.6 min
+12-10 13:43:20 epoch 4/20 done in 1.10 h; lossUV 0.843 lossF1 0.647
+12-10 13:53:36 ep 5 step 200/1290 lossUV 2.426 lossF1 0.551 lr 8.97e-04 10.3 min
+12-10 14:03:49 ep 5 step 400/1290 lossUV 2.005 lossF1 0.573 lr 8.90e-04 20.5 min
+12-10 14:14:05 ep 5 step 600/1290 lossUV 1.590 lossF1 0.578 lr 8.82e-04 30.8 min
+12-10 14:24:21 ep 5 step 800/1290 lossUV 1.383 lossF1 0.585 lr 8.74e-04 41.0 min
+12-10 14:34:37 ep 5 step 1000/1290 lossUV 1.259 lossF1 0.593 lr 8.66e-04 51.3 min
+12-10 14:44:53 ep 5 step 1200/1290 lossUV 1.169 lossF1 0.599 lr 8.57e-04 61.5 min
+12-10 14:49:34 epoch 5/20 done in 1.10 h; lossUV 1.134 lossF1 0.596
+12-10 14:59:48 ep 6 step 200/1290 lossUV 0.675 lossF1 0.572 lr 8.45e-04 10.2 min
+12-10 15:10:01 ep 6 step 400/1290 lossUV 0.667 lossF1 0.560 lr 8.36e-04 20.5 min
+12-10 15:20:15 ep 6 step 600/1290 lossUV 0.654 lossF1 0.562 lr 8.27e-04 30.7 min
+12-10 15:30:29 ep 6 step 800/1290 lossUV 0.663 lossF1 0.567 lr 8.17e-04 40.9 min
+12-10 15:40:45 ep 6 step 1000/1290 lossUV 0.680 lossF1 0.559 lr 8.08e-04 51.2 min
+12-10 15:51:00 ep 6 step 1200/1290 lossUV 0.678 lossF1 0.555 lr 7.98e-04 61.4 min
+12-10 15:55:41 epoch 6/20 done in 1.10 h; lossUV 0.674 lossF1 0.551
+12-10 16:05:57 ep 7 step 200/1290 lossUV 0.674 lossF1 0.473 lr 7.84e-04 10.3 min
+12-10 16:16:13 ep 7 step 400/1290 lossUV 0.706 lossF1 0.476 lr 7.74e-04 20.5 min
+12-10 16:26:29 ep 7 step 600/1290 lossUV 0.673 lossF1 0.487 lr 7.64e-04 30.8 min
+12-10 16:36:44 ep 7 step 800/1290 lossUV 2.284 lossF1 0.499 lr 7.53e-04 41.1 min
+12-10 16:47:02 ep 7 step 1000/1290 lossUV 2.096 lossF1 0.504 lr 7.43e-04 51.4 min
+12-10 16:57:17 ep 7 step 1200/1290 lossUV 1.860 lossF1 0.498 lr 7.32e-04 61.6 min
+12-10 17:01:57 epoch 7/20 done in 1.10 h; lossUV 1.776 lossF1 0.498
+12-10 17:12:14 ep 8 step 200/1290 lossUV 0.610 lossF1 0.497 lr 7.16e-04 10.3 min
+12-10 17:22:30 ep 8 step 400/1290 lossUV 0.533 lossF1 0.464 lr 7.05e-04 20.5 min
+12-10 17:32:46 ep 8 step 600/1290 lossUV 0.550 lossF1 0.447 lr 6.94e-04 30.8 min
+12-10 17:43:00 ep 8 step 800/1290 lossUV 0.557 lossF1 0.448 lr 6.83e-04 41.1 min
+12-10 17:53:15 ep 8 step 1000/1290 lossUV 0.561 lossF1 0.453 lr 6.71e-04 51.3 min
+12-10 18:03:31 ep 8 step 1200/1290 lossUV 0.560 lossF1 0.453 lr 6.60e-04 61.6 min
+12-10 18:08:12 epoch 8/20 done in 1.10 h; lossUV 0.560 lossF1 0.452
+12-10 18:08:12 time budget reached before epoch 9; stopping (resumable)
+12-10 18:08:12 end train
+12-10 18:08:26 start train {'phase': 'train', 'epochs': 20, 'bs': 4, 'budget_h': 1000.0, 'seed': 0, 'limit': 0, 'k_views': 2}
+12-10 18:08:42 resume from epoch 8
+12-10 18:18:59 ep 9 step 200/1290 lossUV 0.515 lossF1 0.364 lr 6.43e-04 10.3 min
+12-10 18:29:15 ep 9 step 400/1290 lossUV 0.526 lossF1 0.400 lr 6.31e-04 20.6 min
+12-10 18:39:33 ep 9 step 600/1290 lossUV 0.505 lossF1 0.398 lr 6.19e-04 30.8 min
+12-10 18:49:49 ep 9 step 800/1290 lossUV 0.522 lossF1 0.406 lr 6.08e-04 41.1 min
+12-10 19:00:05 ep 9 step 1000/1290 lossUV 0.526 lossF1 0.403 lr 5.96e-04 51.4 min
+12-10 19:10:21 ep 9 step 1200/1290 lossUV 0.535 lossF1 0.407 lr 5.84e-04 61.6 min
+12-10 19:15:02 epoch 9/20 done in 1.10 h; lossUV 0.534 lossF1 0.406
+12-10 19:25:20 ep 10 step 200/1290 lossUV 0.576 lossF1 0.355 lr 5.66e-04 10.3 min
+12-10 19:35:36 ep 10 step 400/1290 lossUV 0.535 lossF1 0.358 lr 5.54e-04 20.6 min
+12-10 19:45:52 ep 10 step 600/1290 lossUV 0.546 lossF1 0.360 lr 5.42e-04 30.8 min
+12-10 19:56:08 ep 10 step 800/1290 lossUV 0.512 lossF1 0.360 lr 5.30e-04 41.1 min
+12-10 20:06:24 ep 10 step 1000/1290 lossUV 0.502 lossF1 0.355 lr 5.18e-04 51.4 min
+12-10 20:16:42 ep 10 step 1200/1290 lossUV 0.500 lossF1 0.358 lr 5.05e-04 61.7 min
+12-10 20:21:23 epoch 10/20 done in 1.10 h; lossUV 0.498 lossF1 0.357
+12-10 20:31:40 ep 11 step 200/1290 lossUV 0.702 lossF1 0.305 lr 4.88e-04 10.3 min
+12-10 20:41:55 ep 11 step 400/1290 lossUV 0.642 lossF1 0.323 lr 4.76e-04 20.5 min
+12-10 20:52:11 ep 11 step 600/1290 lossUV 0.585 lossF1 0.315 lr 4.64e-04 30.8 min
+12-10 21:02:26 ep 11 step 800/1290 lossUV 0.557 lossF1 0.307 lr 4.51e-04 41.1 min
+12-10 21:12:42 ep 11 step 1000/1290 lossUV 0.523 lossF1 0.306 lr 4.39e-04 51.3 min
+12-10 21:23:01 ep 11 step 1200/1290 lossUV 0.518 lossF1 0.307 lr 4.27e-04 61.6 min
+12-10 21:27:42 epoch 11/20 done in 1.10 h; lossUV 0.511 lossF1 0.308
+12-10 21:37:58 ep 12 step 200/1290 lossUV 0.446 lossF1 0.252 lr 4.10e-04 10.3 min
+12-10 21:48:14 ep 12 step 400/1290 lossUV 0.408 lossF1 0.259 lr 3.98e-04 20.5 min
+12-10 21:58:29 ep 12 step 600/1290 lossUV 0.426 lossF1 0.259 lr 3.86e-04 30.8 min
+12-10 22:08:47 ep 12 step 800/1290 lossUV 0.437 lossF1 0.274 lr 3.74e-04 41.1 min
+12-10 22:19:05 ep 12 step 1000/1290 lossUV 0.430 lossF1 0.276 lr 3.62e-04 51.4 min
+12-10 22:29:24 ep 12 step 1200/1290 lossUV 0.423 lossF1 0.271 lr 3.51e-04 61.7 min
+12-10 22:34:03 epoch 12/20 done in 1.10 h; lossUV 0.428 lossF1 0.272
+12-10 22:44:20 ep 13 step 200/1290 lossUV 0.385 lossF1 0.234 lr 3.34e-04 10.3 min
+12-10 22:54:33 ep 13 step 400/1290 lossUV 0.380 lossF1 0.237 lr 3.23e-04 20.5 min
+12-10 23:04:49 ep 13 step 600/1290 lossUV 0.388 lossF1 0.232 lr 3.11e-04 30.8 min
+12-10 23:15:05 ep 13 step 800/1290 lossUV 0.378 lossF1 0.220 lr 3.00e-04 41.0 min
+12-10 23:25:23 ep 13 step 1000/1290 lossUV 0.386 lossF1 0.221 lr 2.89e-04 51.3 min
+12-10 23:35:41 ep 13 step 1200/1290 lossUV 0.384 lossF1 0.223 lr 2.78e-04 61.6 min
+12-10 23:40:24 epoch 13/20 done in 1.10 h; lossUV 0.386 lossF1 0.224
+12-10 23:50:40 ep 14 step 200/1290 lossUV 0.325 lossF1 0.182 lr 2.62e-04 10.3 min
+12-11 00:00:56 ep 14 step 400/1290 lossUV 0.328 lossF1 0.176 lr 2.52e-04 20.5 min
+12-11 00:11:12 ep 14 step 600/1290 lossUV 0.330 lossF1 0.173 lr 2.41e-04 30.8 min
+12-11 00:21:28 ep 14 step 800/1290 lossUV 0.345 lossF1 0.173 lr 2.31e-04 41.1 min
+12-11 00:31:46 ep 14 step 1000/1290 lossUV 0.345 lossF1 0.177 lr 2.21e-04 51.4 min
+12-11 00:42:02 ep 14 step 1200/1290 lossUV 0.340 lossF1 0.177 lr 2.11e-04 61.6 min
+12-11 00:46:42 epoch 14/20 done in 1.10 h; lossUV 0.339 lossF1 0.182
+12-11 00:56:59 ep 15 step 200/1290 lossUV 0.309 lossF1 0.130 lr 1.96e-04 10.3 min
+12-11 01:07:15 ep 15 step 400/1290 lossUV 0.326 lossF1 0.162 lr 1.87e-04 20.6 min
+12-11 01:17:33 ep 15 step 600/1290 lossUV 0.313 lossF1 0.152 lr 1.77e-04 30.8 min
+12-11 01:27:51 ep 15 step 800/1290 lossUV 0.312 lossF1 0.146 lr 1.68e-04 41.2 min
+12-11 01:38:08 ep 15 step 1000/1290 lossUV 0.311 lossF1 0.147 lr 1.59e-04 51.4 min
+12-11 01:48:23 ep 15 step 1200/1290 lossUV 0.311 lossF1 0.145 lr 1.50e-04 61.7 min
+12-11 01:53:03 epoch 15/20 done in 1.10 h; lossUV 0.308 lossF1 0.147
+12-11 02:03:17 ep 16 step 200/1290 lossUV 0.270 lossF1 0.132 lr 1.38e-04 10.2 min
+12-11 02:13:34 ep 16 step 400/1290 lossUV 0.268 lossF1 0.126 lr 1.30e-04 20.5 min
+12-11 02:23:48 ep 16 step 600/1290 lossUV 0.278 lossF1 0.119 lr 1.22e-04 30.8 min
+12-11 02:34:04 ep 16 step 800/1290 lossUV 0.273 lossF1 0.122 lr 1.14e-04 41.0 min
+12-11 02:44:21 ep 16 step 1000/1290 lossUV 0.265 lossF1 0.120 lr 1.06e-04 51.3 min
+12-11 02:54:37 ep 16 step 1200/1290 lossUV 0.266 lossF1 0.118 lr 9.87e-05 61.6 min
+12-11 02:59:18 epoch 16/20 done in 1.10 h; lossUV 0.265 lossF1 0.123
+12-11 03:09:33 ep 17 step 200/1290 lossUV 0.226 lossF1 0.081 lr 8.85e-05 10.3 min
+12-11 03:19:48 ep 17 step 400/1290 lossUV 0.244 lossF1 0.094 lr 8.17e-05 20.5 min
+12-11 03:30:02 ep 17 step 600/1290 lossUV 0.240 lossF1 0.102 lr 7.51e-05 30.7 min
+12-11 03:40:19 ep 17 step 800/1290 lossUV 0.246 lossF1 0.113 lr 6.88e-05 41.0 min
+12-11 03:50:33 ep 17 step 1000/1290 lossUV 0.247 lossF1 0.111 lr 6.28e-05 51.3 min
+12-11 04:00:51 ep 17 step 1200/1290 lossUV 0.253 lossF1 0.108 lr 5.70e-05 61.6 min
+12-11 04:05:32 epoch 17/20 done in 1.10 h; lossUV 0.253 lossF1 0.112
+12-11 04:15:47 ep 18 step 200/1290 lossUV 0.234 lossF1 0.111 lr 4.91e-05 10.2 min
+12-11 04:26:02 ep 18 step 400/1290 lossUV 0.219 lossF1 0.102 lr 4.40e-05 20.5 min
+12-11 04:36:17 ep 18 step 600/1290 lossUV 0.215 lossF1 0.102 lr 3.91e-05 30.7 min
+12-11 04:46:32 ep 18 step 800/1290 lossUV 0.212 lossF1 0.099 lr 3.45e-05 41.0 min
+12-11 04:56:47 ep 18 step 1000/1290 lossUV 0.213 lossF1 0.097 lr 3.02e-05 51.3 min
+12-11 05:07:02 ep 18 step 1200/1290 lossUV 0.217 lossF1 0.097 lr 2.62e-05 61.5 min
+12-11 05:11:42 epoch 18/20 done in 1.10 h; lossUV 0.216 lossF1 0.097
+12-11 05:21:57 ep 19 step 200/1290 lossUV 0.192 lossF1 0.057 lr 2.09e-05 10.3 min
+12-11 05:32:12 ep 19 step 400/1290 lossUV 0.203 lossF1 0.073 lr 1.75e-05 20.5 min
+12-11 05:42:27 ep 19 step 600/1290 lossUV 0.209 lossF1 0.078 lr 1.45e-05 30.7 min
+12-11 05:52:42 ep 19 step 800/1290 lossUV 0.217 lossF1 0.084 lr 1.17e-05 41.0 min
+12-11 06:02:57 ep 19 step 1000/1290 lossUV 0.205 lossF1 0.083 lr 9.23e-06 51.2 min
+12-11 06:13:14 ep 19 step 1200/1290 lossUV 0.208 lossF1 0.089 lr 7.04e-06 61.5 min
+12-11 06:17:55 epoch 19/20 done in 1.10 h; lossUV 0.206 lossF1 0.087
+12-11 06:28:10 ep 20 step 200/1290 lossUV 0.200 lossF1 0.102 lr 4.40e-06 10.3 min
+12-11 06:38:25 ep 20 step 400/1290 lossUV 0.203 lossF1 0.099 lr 2.93e-06 20.5 min
+12-11 06:48:42 ep 20 step 600/1290 lossUV 0.212 lossF1 0.094 lr 1.76e-06 30.8 min
+12-11 06:58:58 ep 20 step 800/1290 lossUV 0.206 lossF1 0.086 lr 8.90e-07 41.1 min
+12-11 07:09:16 ep 20 step 1000/1290 lossUV 0.204 lossF1 0.084 lr 3.12e-07 51.4 min
+12-11 07:19:32 ep 20 step 1200/1290 lossUV 0.201 lossF1 0.087 lr 3.00e-08 61.6 min
+12-11 07:24:14 epoch 20/20 done in 1.10 h; lossUV 0.198 lossF1 0.087
+12-11 07:24:14 end train
+12-11 07:24:21 start eval {'phase': 'eval', 'epochs': 20, 'bs': 4, 'budget_h': 1000000000.0, 'seed': 0, 'limit': 0, 'k_views': 2}
+12-11 07:24:50 eval val 0/732 0.1 min
+12-11 07:33:16 eval val 200/732 8.5 min
+12-11 07:41:43 eval val 400/732 16.9 min
+12-11 07:50:10 eval val 600/732 25.4 min
+12-11 07:55:42 eval val done; UV UAR by epoch: [0.5401, 0.6817, 0.7208, 0.7102, 0.7573, 0.7439, 0.7466, 0.7315, 0.7001, 0.7875, 0.7619, 0.7598, 0.7922, 0.8231, 0.8126, 0.8173, 0.8164, 0.8215, 0.82, 0.8226]
+12-11 07:55:45 eval test 0/1551 0.1 min
+12-11 08:04:11 eval test 200/1551 8.5 min
+12-11 08:12:37 eval test 400/1551 16.9 min
+12-11 08:21:04 eval test 600/1551 25.4 min
+12-11 08:29:29 eval test 800/1551 33.8 min
+12-11 08:37:55 eval test 1000/1551 42.2 min
+12-11 08:46:21 eval test 1200/1551 50.6 min
+12-11 08:54:47 eval test 1400/1551 59.1 min
+12-11 09:01:07 eval test done; UV UAR by epoch: [0.5208, 0.6244, 0.6457, 0.6971, 0.7277, 0.7058, 0.7218, 0.7006, 0.679, 0.74, 0.7339, 0.7237, 0.7242, 0.7645, 0.7463, 0.7594, 0.7762, 0.7659, 0.767, 0.7676]
+12-11 09:01:07 end eval
+12-11 09:01:12 start f4 {'phase': 'f4', 'epochs': 20, 'bs': 4, 'budget_h': 1000000000.0, 'seed': 0, 'limit': 0, 'k_views': 2}
+12-11 09:01:12 UV selected epoch (val UAR, 3 views): 14 0.8231
+12-11 09:01:30 f4 cache view 1/2 0/5159 0.0 min
+12-11 09:07:45 f4 cache view 1/2 500/5159 6.3 min
+12-11 09:14:01 f4 cache view 1/2 1000/5159 12.6 min
+12-11 09:20:17 f4 cache view 1/2 1500/5159 18.8 min
+12-11 09:26:34 f4 cache view 1/2 2000/5159 25.1 min
+12-11 09:32:51 f4 cache view 1/2 2500/5159 31.4 min
+12-11 09:39:06 f4 cache view 1/2 3000/5159 37.6 min
+12-11 09:45:23 f4 cache view 1/2 3500/5159 43.9 min
+12-11 09:51:41 f4 cache view 1/2 4000/5159 50.2 min
+12-11 09:57:57 f4 cache view 1/2 4500/5159 56.5 min
+12-11 10:04:15 f4 cache view 1/2 5000/5159 62.8 min
+12-11 10:06:17 f4 cache view 2/2 0/5159 0.0 min
+12-11 10:12:31 f4 cache view 2/2 500/5159 6.3 min
+12-11 10:18:47 f4 cache view 2/2 1000/5159 12.5 min
+12-11 10:25:04 f4 cache view 2/2 1500/5159 18.8 min
+12-11 10:31:21 f4 cache view 2/2 2000/5159 25.1 min
+12-11 10:37:39 f4 cache view 2/2 2500/5159 31.4 min
+12-11 10:43:55 f4 cache view 2/2 3000/5159 37.7 min
+12-11 10:50:14 f4 cache view 2/2 3500/5159 44.0 min
+12-11 10:56:29 f4 cache view 2/2 4000/5159 50.2 min
+12-11 11:02:47 f4 cache view 2/2 4500/5159 56.5 min
+12-11 11:09:04 f4 cache view 2/2 5000/5159 62.8 min
+12-11 11:11:11 F4 seed 0: val UAR 0.8653 test UAR 0.8162 mean g 0.781
+12-11 11:11:14 F4 seed 1: val UAR 0.8949 test UAR 0.8317 mean g 0.667
+12-11 11:11:17 F4 seed 2: val UAR 0.8847 test UAR 0.8351 mean g 0.565
+12-11 11:11:17 end f4
